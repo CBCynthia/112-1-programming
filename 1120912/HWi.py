@@ -1,0 +1,11 @@
+a=input()
+b=int(input())
+c=int(input())
+d=int(input())
+e=int(input())
+f=c+d+e
+g=f/3
+print("Name:%s"%a)
+print("ID:%d"%b)
+print("Average:%d"%g)
+print("Total:%d"%f)

@@ -1,0 +1,39 @@
+三角形
+a=int(input())
+b=int(input())
+c=int(input())
+if (a<=0 or b<=0 or c<=0) or (a+b<=c or c+b<=a or a+c<=b) :
+　　print("not a triangle")
+elif a==b and b==c and a==c :
+　　print("equilateral triangle")
+elif (a==b and b!=c) or (c==b and b!=a) or (a==c and a!=b) :
+　　print("isosceles triangle")
+else:
+　　print("triangle")
+
+BMI
+a=double(input())
+b=double(input())
+BMI=b/(a**2)
+print("%.1f"%BMI)
+
+複數計算
+import math
+a=float(input())
+b=float(input())
+c=float(input())
+d=(b**2)-4*a*c
+e=(-b)/2*a
+if d>=0 :
+　　ans=math.sqrt(d)
+　　ans/=2*a
+　　print(e+ans)
+　　print(e-ans)
+else:
+　　ans=math.sqrt((-1)*d)
+　　ans/=2*a
+　　print("%.1f+%.1f"%(e,ans))
+　　print("%.1f-%.1f"%(e,ans))
+　　
+
+最佳資費

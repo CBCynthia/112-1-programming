@@ -1,0 +1,46 @@
+a1=int(input())
+b1=int(input())
+if b1==2 :
+    c11=int(input())
+    c12=int(input())
+elif b1==1 :
+    c1=int(input())
+a2=int(input())
+b2=int(input())
+if b2==2 :
+    c21=int(input())
+    c22=int(input())
+elif b2==1 :
+    c2=int(input())
+a3=int(input())
+b3=int(input())
+if b3==2 :
+    c31=int(input())
+    c32=int(input())
+elif b3==1 :
+    c3=int(input())
+
+if 
+((a1//1000>10) or (a1//1000<1)) or 
+((a2//1000>10) or (a2//1000<1)) or 
+((a3//1000>10) or (a3//1000<1)) or 
+((b1>2) or (b1<1)) or 
+((b2>2) or (b2<1)) or 
+((b3>2) or (b3<1)) or 
+(((c1/10>5) or (c1/10<1)) or ((c1/10>5) or (c1/10<1))) or 
+(((c11%10>8) or (c11%10<1)) or (((c11/10>5) or (c11/10<1))) or 
+(((c12%10>8) or (c12%10<1)) or ((c12%10>8) or (c12%10<1))) or 
+(((c2/10>5) or (c2/10<1)) or ((c2%10>8) or (c2%10<1))) or 
+(((c21/10>5) or (c21/10<1)) or ((c21%10>8) or (c21%10<1))) or 
+(((c22/10>5) or (c22/10<1)) or ((c22%10>8) or (c22%10<1))) or 
+(((c3/10>5) or (c3/10<1)) or ((c3%10>8) or (c3%10<1))) or 
+(((c31/10>5) or (c31/10<1)) or ((c31%10>8) or (c31%10<1))) or 
+(((c32/10>5) or (c32/10<1)) or ((c32%10>8) or (c32%10<1))) :
+    print("-1")
+    
+elif 
+((c1==c2) or (c1==c21)  or (c1==c22)) or ((c1==c3) or (c1==c31)  or (c1==c32)) or 
+
+((c2==c1) or (c2==c11)  or (c2==c12)) or ((c2==c3) or (c2==c31)  or (c2==c32)) or 
+
+((c3==c1) or (c3==c11)  or (c3==c12)) or ((c3==c2) or (c3==c21)  or (c3==c22)) or 

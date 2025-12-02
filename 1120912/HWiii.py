@@ -1,0 +1,10 @@
+num1=int(input())
+num2=int(input())
+a=num1+num2
+b=num1-num2
+c=num1*num2
+d=num1/num2
+print("Sum:%.2f"%a)
+print("Difference:%.2f"%b)
+print("Product:%.2f"%c)
+print("Quotient:%.2f"%d)
